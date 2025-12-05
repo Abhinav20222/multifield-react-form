@@ -1,0 +1,19 @@
+.welcome-container {
+  display: flex;
+  flex-direction: column; /* One image below the other */
+  align-items: center;    /* Center images horizontally */
+  gap: 20px;              /* Space between images */
+  margin-top: 20px;
+}
+
+.top-img {
+  width: 250px;        /* Adjust size */
+  height: auto;
+  border-radius: 10px; /* Optional */
+}
+
+.bottom-img {
+  width: 250px; 
+  height: auto;
+  border-radius: 10px;
+}
